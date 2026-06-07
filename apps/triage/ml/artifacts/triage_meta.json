@@ -1,0 +1,38 @@
+{
+  "accuracy": 0.9975,
+  "f1_macro": 0.9975,
+  "f1_weighted": 0.9975,
+  "cv_mean_accuracy": 0.9973,
+  "cv_std": 0.0008,
+  "dataset_size": 8120,
+  "train_size": 6496,
+  "test_size": 1624,
+  "classes": [
+    "critical",
+    "high",
+    "low",
+    "medium"
+  ],
+  "per_class": {
+    "low": {
+      "precision": 1.0,
+      "recall": 0.998,
+      "f1": 0.999
+    },
+    "medium": {
+      "precision": 0.998,
+      "recall": 0.998,
+      "f1": 0.998
+    },
+    "high": {
+      "precision": 0.998,
+      "recall": 0.998,
+      "f1": 0.998
+    },
+    "critical": {
+      "precision": 0.995,
+      "recall": 0.998,
+      "f1": 0.996
+    }
+  }
+}
